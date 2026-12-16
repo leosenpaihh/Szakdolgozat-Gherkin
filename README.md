@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://huneducation.com/wp-content/uploads/2024/05/szeged-university-logo-e1716638524452.jpeg" width="100" height="100" alt="Szegedi Tudományegyetem logója">
+
 <h1>Gherkin alapú regressziós tesztkészletek optimalizálása AI-alapú hasonlóságvizsgálattal</h1>
 
 <strong>Lakatos Leonardó Demeter</strong><br>
