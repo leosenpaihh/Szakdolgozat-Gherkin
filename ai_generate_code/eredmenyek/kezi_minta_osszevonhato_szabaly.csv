@@ -1,0 +1,31 @@
+﻿sorszam,klaszter,reteg,rendszer,megkozelites,teszt_nev,pontossag_1_5,teljesseg_1_5,ertelmezhetoseg_1_5,osszevonhato_igen_nem,megjegyzes
+1,13,nagy,gemini,without_clustering,AOOTest-1965_Footnotes_Endnotes_FootnotesPosition.html,5,5,5,igen,
+2,1,nagy,gemini,with_clustering,(teljes klaszterfájl),4,4,4,igen,"A FontEffect0010.docx kimaradt, a multiple_properties.docx és text_direction.docx fájlnevek nincsenek a forrásban, a kitöltött tesztek nem követhetők vissza."
+3,1,nagy,openai,without_clustering,AOOTest-1783_Character_border.html,4,5,4,igen,"Kitalált elvárás: az MS Word-megnyitás sikeressége, a dokumentum kétszer nyílik meg."
+4,6,nagy,gemini,without_clustering,AOOTest-1771_Animation-Emphasis-Basic-Change_Font_Size_Effect.html,5,4,5,nem,Hiányzik az 'It can be opened successfully' elvárás.
+5,6,nagy,openai,with_clustering,(teljes klaszterfájl),5,5,4,igen,"Az Examples sorokból nem derül ki, melyik animációs effektust tesztelik."
+6,13,nagy,openai,with_clustering,(teljes klaszterfájl),4,4,3,igen,"Az 1769-es tesztet más dokumentummal és a könyvjelző-megjelenítési lépés nélkül olvasztotta be, a <Feature> paramétert nem használja."
+7,1,nagy,deepseek,without_clustering,AOOTest-1803_Character_position.html,5,5,4,nem,"A 'step 1/step 2' hivatkozás forrás nélkül nem érthető, a végeredmény kétszer szerepel."
+8,13,nagy,deepseek,without_clustering,AOOTest-1948_Cross_reference_heading.html,5,5,4,igen,A 'step 1 and step 2' hivatkozás forrás nélkül nem érthető.
+9,1,nagy,gemini,without_clustering,AOOTest-1808_Font_effect.html,5,4,5,nem,Hiányzik az 'It can be opened successfully' elvárás.
+10,6,nagy,gemini,with_clustering,(teljes klaszterfájl),5,4,4,igen,"Hiányzik az 'It can be opened successfully' elvárás, az Examples-ből nem derül ki az effektus."
+11,24,kozepes,deepseek,without_clustering,AOOTest-385_Data_-_Validity_-_Criteria_-Decimal_-_equal_00061.html,5,5,4,nem,A 'step 6/step 8' hivatkozás forrás nélkül nem érthető.
+12,28,kozepes,deepseek,with_clustering,(teljes klaszterfájl),5,5,5,nem,
+13,3,kozepes,gemini,with_clustering,(teljes klaszterfájl),5,5,4,igen,Az Examples-ből nem derül ki az átlátszóság mértéke.
+14,27,kozepes,deepseek,with_clustering,(teljes klaszterfájl),4,4,4,igen,"A Linux upgrade nem kapja meg a verziókezelő 8. lépést, a <platform> paramétert a lépések nem használják."
+15,10,kozepes,openai,with_clustering,(teljes klaszterfájl),2,2,2,nem,"Lépésenkénti Examples-sorok: a sorrend elvész, az elvárások elcsúsznak, a 'Manual/Importance' metaadat lépésként szerepel; a beágyazott táblás tesztek (701, 702) eltűntek."
+16,34,kozepes,openai,with_clustering,(teljes klaszterfájl),2,2,2,nem,"Lépésenkénti Examples-sorok elcsúszott elvárásokkal; a menülépés két forgatókönyvből hiányzik; a 'Do step 4,5' hivatkozás értelmetlen."
+17,29,kozepes,deepseek,with_clustering,(teljes klaszterfájl),5,5,4,nem,A 'step 1 and step 2' hivatkozás forrás nélkül nem érthető.
+18,32,kozepes,deepseek,with_clustering,(teljes klaszterfájl),4,4,4,nem,"Hiányzik a diagramikon-ellenőrzés; a Background White sémát rögzít, a sémaváltás lépése hiányzik."
+19,27,kozepes,gemini,with_clustering,(teljes klaszterfájl),3,3,3,igen,"Kitalált Typical/Custom kombinációk, hiányoznak a 3.x/4.x verziók elvárt eredményei, a műveletek a Then-láncban 'And'-ként szerepelnek."
+20,21,kozepes,deepseek,with_clustering,(teljes klaszterfájl),4,4,3,igen,"Szó szerinti átvétel, rossz kulcsszóhasználattal (Given után akció nélküli Then, Undo a Then alatt); az azonos 336/351 tesztet nem vonta össze."
+21,31,kis,gemini,with_clustering,(teljes klaszterfájl),5,4,4,nem,"Hiányoznak a köztes elvárások (new successfully, can select, applied); a záró elvárás homályos."
+22,37,kis,gemini,with_clustering,(teljes klaszterfájl),5,4,5,nem,Hiányzik az 'Assign correctly' és a 'dialog pops up' elvárás.
+23,19,kis,deepseek,with_clustering,(teljes klaszterfájl),4,4,4,nem,"A betűtípus-lista csonka ('Viva'), a köztes elvárások hiányoznak, az AOO bezárása külön forgatókönyv."
+24,49,kis,openai,with_clustering,(teljes klaszterfájl),4,4,3,nem,"Az első Examples-sor oszlopszáma hibás (hiányzik az OK gomb), kimaradt az 'only the second record is displayed' elvárás."
+25,50,kis,gemini,with_clustering,(teljes klaszterfájl),4,3,4,nem,"Kimaradt az alapértelmezett kategória ellenőrzése, a formátum listába kerülése és az alkalmazás más cellákra; a formátumkódok nem köthetők a tesztekhez."
+26,0,kis,openai,without_clustering,AOOTest-2044_User_Variable_Input_Field-No_Field_Names_for_Input_Fields.html,5,5,4,nem,"Az elvárás ('reference inserted in Frame') a forrásból jön, de forrás nélkül nem érthető."
+27,48,kis,openai,with_clustering,(teljes klaszterfájl),3,4,3,nem,"Az első forgatókönyv lépésenkénti Examples-sorokból áll, a sorrend elvész; hiányzik a diagramelemek hozzáadása."
+28,15,kis,gemini,without_clustering,AOOTest-250_Graphic_Bullet-Export-Indent.html,5,5,4,nem,
+29,44,kis,deepseek,with_clustering,(teljes klaszterfájl),5,5,3,nem,"Szó szerinti átvétel: a 'Check actual results' Then alatt áll, a 'Then Not support' nem érthető; a <formula> paramétert a lépések nem használják."
+30,31,kis,openai,without_clustering,AOOTest-207_List_Style-Level_8-add_Paragraph_style.html,5,4,5,nem,Hiányzik a 'new successfully' elvárás.

@@ -1,0 +1,8 @@
+Rendszer,Megkozelites,Forgatokonyvek,Lepesek_osszes,Egyedi_lepesek,Ismetlodesi_arany
+REFERENCIA,szabaly,250,1659,561,0.6618
+OPENAI,without_clustering,321,3147,1625,0.4836
+OPENAI,with_clustering,61,514,377,0.2665
+GEMINI,without_clustering,284,2768,1670,0.3967
+GEMINI,with_clustering,79,665,526,0.209
+DEEPSEEK,without_clustering,274,2840,1530,0.4613
+DEEPSEEK,with_clustering,112,1112,637,0.4272

@@ -1,0 +1,14 @@
+# Cluster: 188
+# Referencia: szabalyalapu
+# Tesztesetek száma: 1
+
+Feature: Cluster 188
+
+# Source: AOOTest-628_AutoText_-_Select_between_Auto_Text_entry_and_Category_item.html
+    Scenario: AOOTest-628 AutoText - Select between Auto Text entry and Category item
+        Given New a Text Document
+        When Select menu Edit-)Auto Text
+        When Select an Auto Text entry
+        When Select a category
+        When Switch between Category and Auto Text entry, check the Name and Shortcut text boxes
+        Then The result is correct

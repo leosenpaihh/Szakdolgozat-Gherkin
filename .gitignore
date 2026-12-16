@@ -1,0 +1,34 @@
+# Titkos adatok (API kulcsok)
+.env
+*_API_KEY*
+*.env.local
+
+# Virtuális környezetek
+.venv/
+.venv_regi/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE beállítások
+.idea/
+.vscode/
+
+# Rendszerfájlok
+.DS_Store
+Thumbs.db
+
+# Naplók és ideiglenes fájlok
+*.log
+*.tmp
+
+# Obsidian jegyzetek
+Obsidian_Szakdoga/
+
+# Régi README és személyes jegyzetek
+README_OLD.md
+info/
+struktura.txt
