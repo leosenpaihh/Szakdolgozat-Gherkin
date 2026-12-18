@@ -1,0 +1,2 @@
+sziluett_euklideszi_199=0.2975
+sziluett_koszinusz_199=0.4210

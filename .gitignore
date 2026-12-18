@@ -1,5 +1,6 @@
 # Titkos adatok (API kulcsok)
 .env
+.env.*
 *_API_KEY*
 *.env.local
 
@@ -12,6 +13,7 @@ env/
 # Python cache
 __pycache__/
 *.py[cod]
+.pytest_cache/
 
 # IDE beállítások
 .idea/
@@ -25,10 +27,12 @@ Thumbs.db
 *.log
 *.tmp
 
-# Obsidian jegyzetek
+# Saját jegyzetek, nem a repó részei
 Obsidian_Szakdoga/
-
-# Régi README és személyes jegyzetek
 README_OLD.md
 info/
 struktura.txt
+ures_futtatas.txt
+comparsion/
+data/
+*.docx

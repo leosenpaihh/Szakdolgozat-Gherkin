@@ -1,5 +1,5 @@
 """
-Kézi minőségi minta: 30 tétel, klaszterméret szerint rétegezve, rögzített seeddel.
+Kézi minőségi minta (8d): 30 tétel, klaszterméret szerint rétegezve, rögzített seeddel.
 
 Egy sor = egy (klaszter, rendszer, megközelítés) hármas + egy konkrét teszt.
 - Nem klaszterezett módnál a tesztet a '# Source:' nevek közül választjuk ki,

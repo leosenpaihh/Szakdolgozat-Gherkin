@@ -1,0 +1,34 @@
+# Csoport: 37
+# Feltetel: hasonlo_utasitas_nelkul
+# AI: OPENAI
+# Teszt: AOOTest-657_Default_jumping_TOC--Modify_the_TOC.html
+# Teszt: AOOTest-672_Default_jumping_TOC--Insert_TOC_with_default_settings.html
+
+Feature: Modify and Insert Table of Contents (TOC)
+
+Background:
+  Given a New Text Document
+
+Scenario: Modify the TOC
+  When I input two paragraphs
+  And I assign the first paragraph to Heading 1 style
+  And I assign the second paragraph to Heading 2 style
+  Then it should assign correctly
+  When I click 'Insert-)Index and Tables-)Indexes and Tables...'
+  Then the Insert Index/Table dialog should pop up
+  When I click the OK button
+  Then a default Index and Table should be inserted correctly
+  When I change the second paragraph style to Heading 3
+  And I right click on the TOC and select Update menu item
+  Then the TOC should update correctly
+  And the Heading 2 should change to Heading 3 in TOC item
+
+Scenario: Insert TOC with default settings
+  When I input two paragraphs
+  And I assign the first paragraph to Heading 1 style
+  And I assign the second paragraph to Heading 2 style
+  Then it should assign correctly
+  When I click 'Insert-)Index and Tables-)Indexes and Tables...'
+  Then the Insert Index/Table dialog should pop up
+  When I click the OK button
+  Then a default Index and Table should be inserted correctly

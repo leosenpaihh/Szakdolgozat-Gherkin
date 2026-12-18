@@ -1,0 +1,5 @@
+ido,ai,megkozelites,klaszter,bemeneti_token,kimeneti_token,masodperc
+2026-12-17T23:30:27,gemini,without_clustering,51,435,294,2.24
+2026-12-17T23:30:29,gemini,without_clustering,51,472,282,1.04
+2026-12-17T23:30:31,gemini,with_clustering,51,809,291,1.13
+2026-12-17T23:30:34,gemini,without_clustering,52,453,302,1.38

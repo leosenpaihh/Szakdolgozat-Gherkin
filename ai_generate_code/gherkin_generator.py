@@ -322,6 +322,10 @@ for cluster_id in TARGET_CLUSTERS:
     # --- KLASZTEREZÉSSEL GENERÁLÁS ---
     output_path_with = f'output/{AI_PROVIDER}/with_clustering/cluster_{cluster_id}.feature'
 
+    if os.path.exists(output_path_with) and "# HIBA" not in open(output_path_with, encoding='utf-8').read():
+        print("  Klaszterezett kimenet már kész, kihagyva")
+        continue
+
     if len(raw_tests) < 2:
         print(f"\n  Csak 1 teszteset - klaszterezés nem lehetséges!")
         with open(output_path_with, 'w', encoding='utf-8') as f:
