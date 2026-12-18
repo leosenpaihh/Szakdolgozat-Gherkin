@@ -17,7 +17,7 @@ Mit csinál:
 
 Futtatás az ai_generate_code mappából:
   python elemzes.py
-Kimenet: eredmenyek/elemzes/*.csv és eredmenyek/elemzes/abrak/*.png
+Kimenet: eredmenyek/elemzes/*.csv és referencia/teljes/ (az ábrákat az abrak.py készíti)
 """
 
 import ast

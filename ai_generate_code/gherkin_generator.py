@@ -11,7 +11,7 @@ import datetime
 CURRENT_MODE = None      # "without_clustering" vagy "with_clustering"
 CURRENT_CLUSTER = None
 
-# Módosult log_call függvény: Minden AI-nak külön token_log fájl.
+# Tokennapló: modellenként és futtatásonként külön CSV-fájl.
 RUN_ID = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
 
 
@@ -41,8 +41,8 @@ OPENAI_MODEL = "gpt-4o-mini"
 DEEPSEEK_MODEL = "deepseek-flash"          # DeepSeek-V4.1-Flash-1017
 DEEPSEEK_BASE_URL = "https://api.deepseek.com"
 
-# Gondolkodási mód kikapcsolása, hogy a kimeneti token összehasonlítható legyen
-# az OpenAI-modellel. Ha a próbafutás hibát ad, állítsd False-ra és dokumentáld.
+# A DeepSeek gondolkodási módja kikapcsolva, hogy a rejtett gondolkodási tokenek
+# ne torzítsák a kimeneti tokenek összevetését a többi modellel.
 DEEPSEEK_THINKING_OFF = True
 
 
@@ -140,7 +140,7 @@ def generate_with_gemini(prompt):
         try:
             t0 = time.time()
             response = gemini_client.models.generate_content(
-                model="gemini-3.1-flash-lite",
+                model=GEMINI_MODEL,
                 contents=prompt
             )
             log_call("gemini",
@@ -186,7 +186,7 @@ def generate_with_openai(prompt):
         try:
             t0 = time.time()
             response = openai_client.chat.completions.create(
-                model="gpt-4o-mini",
+                model=OPENAI_MODEL,
                 messages=[{"role": "user", "content": prompt}]
             )
             log_call("openai",

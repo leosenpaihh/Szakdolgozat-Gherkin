@@ -43,6 +43,6 @@
 
 Összesen: 11 igen, 19 nem.
 
-## Megjegyzés a dolgozathoz
+## Korlát
 
-A jelölés egy előre rögzített szabályon alapul, amelyet a szkript számolt ki az eredeti tesztek lépéseiből. Azt jelzi, hogy két teszt technikailag ugyanazt a mintát követi-e. Azt nem bizonyítja, hogy az összevonás a gyakorlatban is helyes lenne, mivel két azonos mintájú teszt eltérő célt is ellenőrizhet.
+A jelölés egy előre rögzített szabályon alapul, és az eredeti tesztek lépései alapján készült. Azt jelzi, hogy két teszt technikailag ugyanazt a mintát követi-e. Azt nem bizonyítja, hogy az összevonás a gyakorlatban is helyes lenne, mivel két azonos mintájú teszt eltérő célt is ellenőrizhet.

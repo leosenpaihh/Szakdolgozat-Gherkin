@@ -69,7 +69,7 @@ def test_lefedes_es_jaccard_szelso_esetek():
 
 def test_szintaxis():
     assert E.szintaxis_rendben("Feature: A\n  Scenario: B\n    Given x\n")
-    # ket Feature egy fajlban nem megengedett (ez okozza a tesztenkenti fajlok fajlszintu hibajat is)
+    # két Feature egy fájlban nem megengedett (ez okozza a tesztenkénti fájlok fájlszintű hibáját is)
     assert not E.szintaxis_rendben("Feature: A\n  Scenario: B\n    Given x\nFeature: C\n  Scenario: D\n    Given y\n")
 
 

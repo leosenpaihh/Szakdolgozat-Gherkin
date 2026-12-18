@@ -1,13 +1,14 @@
 """
 Gherkin-kimenetek ellenőrzése, két szempont szerint:
   1. szintaxis: a gherkin-official parser elemzi-e a fájlt / blokkot
-  2. sorrendi szabályok: a lépések kulcsszavainak sorrendje értelmes-e
+  2. sorrendi konvenció: a lépések kulcsszavai a Given–When–Then sorrendet követik-e
 
-A sorrendi szabályok szigorúak, nem heurisztikák. Egy forgatókönyv hibás, ha:
+A sorrendi eltérés nem szintaktikai hiba, csak a konvenciótól való eltérés.
+Egy forgatókönyv eltér a konvenciótól, ha:
   - az első lépés nem Given (vagy And/But),
   - Given jön When vagy Then után,
   - When-re végződik, nincs utána Then.
-(A Then utáni And/But használata szokásos Gherkin-stílus, nem hiba.)
+(A Then utáni And/But használata szokásos Gherkin-stílus, nem eltérés.)
 
 Futtatás az ai_generate_code mappából:
   python gherkin_ellenorzes.py

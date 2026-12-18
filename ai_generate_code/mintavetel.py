@@ -1,5 +1,9 @@
 """
-Kézi minőségi minta (8d): 30 tétel, klaszterméret szerint rétegezve, rögzített seeddel.
+Kézi minőségi minta: 30 tétel, klaszterméret szerint rétegezve, rögzített seeddel.
+
+A minta az első generálási szakasz (0–50. klaszter) kimeneteiből készült, ezért a
+szkript csak ezeket a klasztereket veszi figyelembe (MINTA_MAX_KLASZTER). Így a
+teljes, 199 klaszteres kimenetek mellett is ugyanazt a mintát adja vissza.
 
 Egy sor = egy (klaszter, rendszer, megközelítés) hármas + egy konkrét teszt.
 - Nem klaszterezett módnál a tesztet a '# Source:' nevek közül választjuk ki,
@@ -30,6 +34,7 @@ CLUSTER_FAJL = "../cluster_analysis/clusters.txt"
 REFERENCIA_MAPPA = "referencia/szabaly"
 KIMENET = "eredmenyek/kezi_minta.csv"
 SEED = 42
+MINTA_MAX_KLASZTER = 50       # az első generálási szakasz utolsó klasztere
 RETEGEK = [("nagy", 10, None), ("kozepes", 4, 9), ("kis", 2, 3)]
 SOROK_RETEGENKENT = 10
 EGESZ_FAJL = "(teljes klaszterfájl)"
@@ -62,7 +67,7 @@ def main():
     # Csak azok a klaszterek, amelyekhez a referencia és a kimenet megvan
     jelolt = []
     for k, m in sorted(meret.items()):
-        if m < 2:
+        if m < 2 or k > MINTA_MAX_KLASZTER:
             continue
         ref = os.path.join(REFERENCIA_MAPPA, f"cluster_{k}.feature")
         if not os.path.exists(ref):

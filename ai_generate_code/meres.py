@@ -15,7 +15,7 @@ MEGKOZELITESEK = ["without_clustering", "with_clustering"]
 REFERENCIA_MAPPA = "referencia/szabaly"   # referencia_generalo.py kimenete
 
 # Rendszerek. "ar": USD / 1M token. None = nincs ár megadva.
-# A modellek és árak forrásait a dolgozat forrásjegyzékében kell rögzíteni.
+# Az árak a futtatás idején érvényes árlistából származnak.
 RENDSZEREK = {
     "OPENAI":   {"ai": "openai",   "mappa": "output/openai",
                  "ar": {"be": 0.15, "ki": 0.60}},   # gpt-4o-mini, standard
